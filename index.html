@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная визитка Льва Ломоносова">
+  <title>Лев Ломоносов | Личное дело</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="sheet">
+    <header class="masthead">
+      <p>Личное дело № 228</p>
+      <nav aria-label="Разделы визитки">
+        <a href="#about">О заключённом</a>
+        <a href="#skills">Навыки</a>
+        <a href="#works">Примеры работ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+    <section class="profile" aria-labelledby="name">
+      <figure>
+        <img src="portrait.png" alt="Лев Ломоносов анфас и в профиль на фоне ростомера" width="1448" height="1086">
+        <figcaption><span>Анфас</span><span>Профиль</span></figcaption>
+      </figure>
+      <div>
+        <p class="label">УЧЁТНАЯ КАРТОЧКА</p>
+        <h1 id="name">Лев<br>Ломоносов</h1>
+        <p class="occupation">Студент, разработчик и просто крутой чел</p>
+        <dl class="details">
+          <div><dt>Рост</dt><dd>176 см</dd></div>
+          <div><dt>Вес</dt><dd>69 кг</dd></div>
+          <div><dt>Адрес проживания</dt><dd>Неизвестно</dd></div>
+          <div><dt>Род занятий</dt><dd>Программирование</dd></div>
+          <div><dt>Учебный стаж</dt><dd>Четыре курса колледжа</dd></div>
+          <div><dt>Статья</dt><dd>Вайбкодинг</dd></div>
+        </dl>
+        
+      </div>
+    </section>
+    <section class="entry" id="about">
+      <h2>О заключённом</h2>
+      <p>Занимается программированием и любит собирать проекты, которыми можно пользоваться. За его плечами четыре курса колледжа и один видеоурок по Python, просмотренный до конца. За время учёбы он написал несколько программ, сверстал сайты и поработал с базами данных.</p>
+    </section>
+    <section class="entry" id="skills">
+      <h2>Навыки</h2>
+      <ul class="records">
+        <li><strong>Разработка ПО</strong><span>Пишет учебные приложения на C++, C#, Python и Java.</span></li>
+        <li><strong>Веб-разработка</strong><span>Верстает сайты на HTML и CSS, добавляет интерактивность на JavaScript.</span></li>
+        <li><strong>Базы данных</strong><span>Проектирует таблицы, связывает их и пишет SQL-запросы.</span></li>
+        <li><strong>Лютый вайбкодинг</strong><span>Быстро собирает прототипы с помощью ИИ, потом проверяет код и исправляет ошибки.</span></li>
+      </ul>
+    </section>
+    <section class="entry" id="works">
+      <h2>Примеры работ</h2>
+      <div class="works">
+        <figure>
+          <img src="kinorozysk-ultra.png" alt="Главная страница проекта Kinorozysk Ultra" width="1440" height="900" loading="lazy">
+          <figcaption>Kinorozysk Ultra</figcaption>
+        </figure>
+        <figure>
+          <img src="north-and-blade.png" alt="Главная страница барбершопа North &amp; Blade" width="1440" height="900" loading="lazy">
+          <figcaption>North &amp; Blade</figcaption>
+        </figure>
+      </div>
+    </section>
+    <footer id="contacts">
+      <h2>Контакты</h2>
+      <table class="contacts">
+        <tbody>
+          <tr><th scope="row">Email</th><td><a href="mailto:sanyaribak9@gmail.com">sanyaribak9@gmail.com</a></td></tr>
+          <tr><th scope="row">GitHub</th><td><a href="https://github.com/SanyaRibak?tab=repositories">SanyaRibak</a></td></tr>
+          <tr><th scope="row">Telegram</th><td><a href="https://t.me/Lomonosovlev">@Lomonosovlev</a></td></tr>
+        </tbody>
+      </table>
+    </footer>
+  </main>
+</body>
+</html>
+
