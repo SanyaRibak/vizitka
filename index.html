@@ -12,13 +12,14 @@
     <header class="masthead">
       <p>Личное дело № 228</p>
       <nav aria-label="Разделы визитки">
+        <a href="#profile">Учётная карточка</a>
         <a href="#about">О заключённом</a>
         <a href="#skills">Навыки</a>
         <a href="#works">Примеры работ</a>
         <a href="#contacts">Контакты</a>
       </nav>
     </header>
-    <section class="profile" aria-labelledby="name">
+    <section class="profile" id="profile" aria-labelledby="name">
       <figure>
         <img src="portrait.png" alt="Лев Ломоносов анфас и в профиль на фоне ростомера" width="1448" height="1086">
         <figcaption><span>Анфас</span><span>Профиль</span></figcaption>
@@ -40,7 +41,8 @@
     </section>
     <section class="entry" id="about">
       <h2>О заключённом</h2>
-      <p>Занимается программированием и любит собирать проекты, которыми можно пользоваться. За его плечами четыре курса колледжа и один видеоурок по Python, просмотренный до конца. За время учёбы он написал несколько программ, сверстал сайты и поработал с базами данных.</p>
+      <p>Занимается программированием и любит собирать проекты, которыми можно пользоваться. За его плечами четыре курса колледжа и один видеоурок по Python, просмотренный до конца. За время учёбы он написал несколько программ, сверстал сайты и поработал с базами данных. Особый интерес проявляет к веб-разработке, созданию интерфейсов и автоматизации повседневных задач.</p>
+      <p>В свободное время экспериментирует с различными технологиями, пробует новые инструменты и доводит собственные проекты до рабочего состояния. В процессе разработки активно практикует вайбкодинг, но при необходимости самостоятельно разбирается в коде и исправляет ошибки. Среди его работ есть сервис поиска фильмов, сайт барбершопа с онлайн-записью и другие учебные приложения. К своей деятельности относится с интересом и периодически с юмором.</p>
     </section>
     <section class="entry" id="skills">
       <h2>Навыки</h2>
@@ -54,25 +56,35 @@
     <section class="entry" id="works">
       <h2>Примеры работ</h2>
       <div class="works">
-        <figure>
-          <img src="kinorozysk-ultra.png" alt="Главная страница проекта Kinorozysk Ultra" width="1440" height="900" loading="lazy">
-          <figcaption>Kinorozysk Ultra</figcaption>
-        </figure>
-        <figure>
-          <img src="north-and-blade.png" alt="Главная страница барбершопа North &amp; Blade" width="1440" height="900" loading="lazy">
-          <figcaption>North &amp; Blade</figcaption>
-        </figure>
+        <details class="project">
+          <summary>
+            <img src="kinorozysk-ultra.png" alt="Главная страница проекта Kinorozysk Ultra" width="1440" height="900" loading="lazy">
+            <span class="project-name">Kinorozysk Ultra</span>
+          </summary>
+          <div class="project-description">
+            <p>Сервис поиска фильмов с русскоязычным интерфейсом. Позволяет искать фильмы по названию, смотреть подборки, рейтинги, постеры и подробную информацию о фильмах. Данные загружаются из TMDB.</p>
+            <p>Технологии: React, Vite, CSS, TMDB API.</p>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <img src="north-and-blade.png" alt="Главная страница барбершопа North &amp; Blade" width="1440" height="900" loading="lazy">
+            <span class="project-name">North &amp; Blade</span>
+          </summary>
+          <div class="project-description">
+            <p>Сайт вымышленного барбершопа с онлайн-записью. Клиент может выбрать услугу, мастера и свободное время. Для управления записями, услугами и расписанием предусмотрена административная панель.</p>
+            <p>Технологии: React, TypeScript, ASP.NET Core, PostgreSQL.</p>
+          </div>
+        </details>
       </div>
     </section>
     <footer id="contacts">
       <h2>Контакты</h2>
-      <table class="contacts">
-        <tbody>
-          <tr><th scope="row">Email</th><td><a href="mailto:sanyaribak9@gmail.com">sanyaribak9@gmail.com</a></td></tr>
-          <tr><th scope="row">GitHub</th><td><a href="https://github.com/SanyaRibak?tab=repositories">SanyaRibak</a></td></tr>
-          <tr><th scope="row">Telegram</th><td><a href="https://t.me/Lomonosovlev">@Lomonosovlev</a></td></tr>
-        </tbody>
-      </table>
+      <ul class="contacts">
+        <li><a href="mailto:sanyaribak9@gmail.com"><span class="mail-icon" aria-hidden="true">✉</span>sanyaribak9@gmail.com</a></li>
+        <li><a href="https://github.com/SanyaRibak?tab=repositories"><img src="github-icon.svg" alt="" width="18" height="18">GitHub</a></li>
+        <li><a href="https://t.me/Lomonosovlev"><img src="telegram-icon.svg" alt="" width="18" height="18">@Lomonosovlev</a></li>
+      </ul>
     </footer>
   </main>
 </body>

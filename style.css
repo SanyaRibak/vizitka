@@ -108,7 +108,7 @@ h1 { font-size: clamp(36px, 6vw, 100px); }
   border-top: 3px double #59513f;
   padding-block: clamp(24px, 4vw, 70px);
 }
-.entry p { max-width: 70ch; margin: 0; font-size: clamp(17px, 1.55vw, 23px); }
+.entry p { margin: 0; font-size: clamp(17px, 1.55vw, 23px); }
 [id] { scroll-margin-top: 120px; }
 .records li { padding-block: 14px; }
 footer { padding-bottom: 32px; }
@@ -121,24 +121,42 @@ footer { padding-bottom: 32px; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
-.works figcaption { padding: 9px 5px 4px; font-weight: bold; }
-table.contacts {
-  display: table;
-  width: 100%;
-  border-collapse: collapse;
-  border: 2px solid #59513f;
+#about p + p { margin-top: 16px; }
+.works { align-items: start; }
+.project {
+  border: 1px solid #59513f;
+  background: #f0e5c7;
+  min-width: 0;
+  padding: 5px;
 }
-.contacts th, .contacts td {
-  border: 1px solid #847353;
-  padding: clamp(8px, 2vw, 22px);
-  text-align: left;
+.project summary { display: block; cursor: pointer; list-style: none; }
+.project summary::-webkit-details-marker { display: none; }
+.project summary:focus-visible { outline: 2px solid #852e23; }
+.project-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6px;
+  font: inherit;
 }
-.contacts th {
-  width: 24%;
-  background: #d7c69e;
-  font-family: Bahnschrift, "Arial Narrow", Arial, sans-serif;
+.project-name::after { content: "+"; color: #633021; }
+.project[open] .project-name::after { content: "−"; }
+.project-description { border-top: 1px solid #aaa082; padding: 12px 6px; }
+.project-description p { font: inherit; }
+.project-description p + p { margin-top: 10px; }
+#contacts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 14px 0 0;
+  margin-top: 0;
 }
-.contacts td { font-size: clamp(15px, 2vw, 25px); font-weight: bold; }
+#contacts h2 { font-size: 15px; margin: 0; }
+.contacts { font-size: 14px; align-items: center; }
+.contacts a { display: inline-flex; align-items: center; gap: 6px; }
+.contacts img { width: 18px; height: 18px; }
+.mail-icon { font-size: 19px; line-height: 1; }
 @media (max-width: 760px) {
   .works { grid-template-columns: minmax(0, 1fr); }
 }
